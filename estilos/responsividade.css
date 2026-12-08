@@ -1,0 +1,545 @@
+@media screen and (max-width: 480px) {
+    .cabecalho {
+        height: 50rem;
+    }
+    
+    .navbar {
+        width: fit-content;
+        position: absolute;
+    }
+    
+    .navbar ul {
+        display: none;
+    }
+
+    .navbar img {
+        height: 1.5cm;
+    }
+
+    #Inicio {
+        margin-top: 8rem;
+    }
+
+    #Inicio h1 {
+        font-size: 3rem;
+        mix-blend-mode: color-dodge;
+        color: rgb(213, 213, 213);
+    }
+
+    #Inicio h2 {
+        font-size: 2rem;
+    }
+
+    #Inicio p {
+        font-size: 1.5rem;
+    }
+
+    #Inicio .inicio-button {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: fit-content;
+        margin: 0;
+        gap: 1rem;
+        text-align: left;
+        margin-left: 0.3rem;
+    }
+
+    #Inicio .inicio-button a {
+        font-size: 0.8rem;
+        padding: 0.8rem
+    }
+
+    #Solucoes {
+        height: auto;
+    }
+
+    #Solucoes h2 {
+        font-size: 2rem;
+    }
+
+    #Solucoes .solucoes-text {
+        font-size: 1.5rem;
+        padding: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    #Solucoes a {
+        font-size: 0.8rem;
+        padding: 0.8rem;
+    }
+
+    #Solucoes .solucoes-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        width: 95%;
+        text-align: center;
+        margin: 0;
+        margin-bottom: 1rem;
+        border-radius: 2rem;
+        margin-left: 0.5rem
+    }
+
+    .card h3 {
+        font-size: 1.5rem
+    }
+
+    .card img {
+        height: 1.5cm;
+    }
+
+    .card p {
+        font-size: 1rem
+    }
+
+    #Formacao {
+        height: auto;
+    }
+
+    #Formacao h2 {
+        font-size: 2rem;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    #Formacao p {
+        font-size: 1.5rem;
+        text-align: center;
+        padding: 0.5rem;
+        margin-left: 0;
+    }
+
+    #Formacao li {
+        width: 90%;
+        margin-left: 0.8rem;
+        font-size: 1.3rem;
+        background-color: #FBFAFE;
+        color: #131015;
+        mix-blend-mode: initial;
+    }
+
+    #Formacao img {
+        height: 1.3cm;
+    }
+
+    #Projetos {
+        height: auto;
+    }
+
+    #Projetos h2 {
+        font-size: 2rem;
+    }
+
+    #Projetos .projetos-texto {
+        font-size: 1.5rem;
+        padding: 0.5rem;
+    }
+
+    #Projetos .projetos-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .card1 {
+        padding: 1rem;
+        width: 100%;
+        border-radius: 2rem;
+    }
+
+    .card1 img {
+        height: 3.5cm;
+    }
+
+    .card1 h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .card1 p {
+        font-size: 1rem;
+    }
+
+    .card1 a {
+        font-size: 1rem;
+    }
+
+    #Sobre {
+        height: 60rem;
+    }
+
+    #Sobre h2 {
+        font-size: 2rem;
+        padding: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    #Sobre .sobre-conteudo {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        text-align: center;
+    }
+
+    .sobre-imagem img {
+        height: 7.5cm;
+    }
+
+    .sobre-conteudo-estilizacao p {
+        font-size: 1rem;
+        padding: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    .sobre-conteudo-estilizacao ul {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .sobre-conteudo-estilizacao a {
+        font-size: 0.8rem;
+        padding: 0.8rem;
+    }
+
+    .sobre-conteudo-estilizacao ul li:not(:last-child) {
+        margin-right: 0;
+    }
+}
+
+/* Medidas para Celulares Deitados */ 
+
+@media screen and (max-width: 956px) and (orientation: landscape) {
+    .cabecalho {
+        height: 30rem;
+    }
+    
+    .navbar {
+        width: 25%;
+        margin-top: 0.5rem;
+        position: absolute;
+    }
+    
+    .navbar ul {
+        display: none;
+    }
+
+    .navbar img {
+        height: 1.5cm;
+    }
+
+    #Inicio {
+        margin-top: 7rem;
+    }
+
+    #Inicio h1 {
+        font-size: 2.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    #Inicio h2 {
+        font-size: 1.5rem;
+    }
+
+    #Inicio p {
+        font-size: 1rem;
+    }
+
+    #Inicio .inicio-button a {
+        font-size: 0.8rem;
+    }
+
+    #Solucoes {
+        height: auto;
+    }
+
+    #Solucoes h2 {
+        font-size: 2rem;
+    }
+
+    #Solucoes .solucoes-text {
+        font-size: 1.5rem;
+    }
+
+    #Solucoes a {
+        font-size: 1rem;
+        padding: 1rem;
+    }
+
+    #Solucoes .solucoes-cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    .card {
+        margin: 0;
+        width: 95%;
+        margin-left: 0.5rem;
+    }
+
+    .card h3 {
+        font-size: 1.6rem;
+    }
+
+    .card img {
+        height: 1.5cm;
+    }
+
+    #Formacao {
+        height: auto;
+    }
+
+    #Formacao h2 {
+        font-size: 2rem;
+    }
+
+    #Formacao p {
+        font-size: 1.5rem;
+    }
+
+    #Formacao li {
+        width: 50%;
+        font-size: 1.5rem;
+    }
+
+    #Projetos {
+        height: auto;
+    }
+
+    #Projetos h2 {
+        font-size: 2rem;
+    }
+
+    #Projetos .projetos-texto {
+        font-size: 1.5rem;
+    }
+
+    #Projetos .projetos-cards {
+        gap: 1rem;
+    }
+
+    .card1 {
+        padding: 1rem;
+        width: 90%;
+        margin-left: 1.25rem;
+    }
+
+    .card1 h3 {
+        font-size: 1.3rem;
+    }
+
+    .card1 img {
+        height: 3.5cm;;
+    }
+
+    .card1 a {
+        font-size: 1rem;
+    }
+
+    #Sobre {
+        height: 35rem;
+    }
+
+    #Sobre h2 {
+        font-size: 2rem;
+    }
+
+    .sobre-imagem img {
+        height: 8cm;;
+    }
+
+    #Sobre .sobre-conteudo {
+        gap: 1rem;
+        justify-content: space-around;
+    }
+
+    .sobre-conteudo-estilizacao p {
+        font-size: 1.5rem;
+    }
+
+    .sobre-conteudo-estilizacao ul li:not(:last-child) {
+        margin-right: 1rem;
+    }
+
+    .sobre-conteudo-estilizacao a {
+        font-size: 1rem;
+    }
+}
+
+/* Medida para Tablets, tanto deitado, quanto em Pé */ 
+
+@media screen and (min-width: 768px) and (max-width: 1032px) and (orientation: portrait) {
+    .cabecalho {
+        height: 80rem;
+    }
+    
+    .navbar {
+        padding: 4rem;
+        position: absolute;
+    }
+    
+    .navbar ul {
+        display: none;
+    }
+
+    .navbar img {
+        height: 3.5cm
+    }
+
+    #Inicio {
+        margin-top: 12rem;
+    }
+
+    #Inicio h1 {
+        font-size: 6.5rem;
+    }
+
+    #Inicio h2 {
+        font-size: 5rem;
+    }
+
+    #Inicio p {
+        font-size: 4rem;
+    }
+
+    #Inicio .inicio-button a {
+        font-size: 1.5rem;
+    }
+
+    #Solucoes h2 {
+        font-size: 5rem;
+    }
+
+    #Solucoes .solucoes-text {
+        font-size: 3rem;
+        padding: 1rem;
+    }
+
+    #Solucoes a {
+        font-size: 2rem;
+    }
+
+    #Solucoes .solucoes-cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);  
+    }
+
+    .card {
+        width: 90%;
+        margin: 0;
+        margin-left: 1rem;
+    }
+
+    #Formacao h2 {
+        font-size: 5rem;
+    }
+
+    #Formacao p {
+        font-size: 3rem;    
+    }
+
+    #Formacao li {
+        width: 75%;
+    }
+
+    #Projetos {
+        height: auto;
+    }
+
+    #Projetos h2 {
+        font-size: 5rem;
+    }
+
+    #Projeto .projetos-texto {
+        font-size: 3rem;
+        padding: 1rem;
+    }
+    
+    #Projetos .projetos-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .card1 {
+        margin-bottom:0.5rem
+    }
+
+    #Sobre {
+        height: 40rem;
+    }
+
+    #Sobre h2 {
+        font-size: 5rem;
+    }
+
+    #Sobre .sobre-conteudo {
+        justify-content: center;
+        gap: 1.5rem;;
+    }
+
+    .sobre-imagem img {
+        height: 8cm;
+    }
+
+    .sobre-conteudo-estilizacao p {
+        font-size: 1.5rem;
+    }
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1440px) {
+    .navbar {
+        padding: 3rem;
+        width: 50%;
+        position: absolute;
+    }
+    
+    .navbar ul {
+        display: none;
+    }
+
+    .navbar img {
+        height: 3cm;
+    }
+
+    #Inicio h1 {
+        font-size: 5rem;
+    }
+
+    #Inicio h2 {
+        font-size: 3.5rem;
+    }
+
+    #Inicio p {
+        font-size: 2.5rem;
+    }
+
+    #Inicio .inicio-button a {
+        font-size: 1.5rem;
+    }
+
+    #Solucoes {
+        height: auto;
+    }
+
+    #Solucoes h2 {
+        font-size: 4rem;
+    }
+
+    #Solucoes .solucoes-text {
+        font-size: 2.5rem;
+    }
+
+    .card {
+        width: 80%;
+        margin-left: 2.8rem;
+    }
+
+    #Formacao {
+        height: auto;
+    }
+
+
+}

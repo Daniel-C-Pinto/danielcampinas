@@ -1,0 +1,356 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.7s ease-in-out;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.cabecalho {
+    font-family: "Poppins", sans-serif;
+    background-image: url("../imagens/fundo.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    height: 80px;
+    align-items: center;
+    gap: 3rem;
+    background-color: #fdfdfd;
+    border-radius: 2rem;
+    width: 60%;
+    align-self: center;
+    margin-top: 1.5rem;
+    position: fixed;
+    z-index: 1000;
+}
+
+.navbar img {
+    height: 2cm;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar ul li {
+    list-style: none;;
+}
+
+.navbar ul li:not(:last-child) {
+    margin-right: 28px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #131015;
+    font-size: 1.1rem;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+    color: #210547;
+}
+
+#Inicio {
+    margin-top: 10vw;
+}
+
+#Inicio h1 {
+    color: #dcdbdd;
+    font-size: 5vw;
+    margin-left: 3vw;
+    margin-bottom: 1rem;
+    mix-blend-mode: color-dodge;
+}
+
+#Inicio h2 {
+    color: #cfcdd6;
+    margin-left: 3vw;
+    margin-bottom: 1rem;
+    font-size: 3vw;
+    mix-blend-mode: color-dodge;
+}
+
+#Inicio p {
+    color: #cfcdd6;
+    font-size: 1.5vw;
+    margin-left: 3vw;
+    margin-bottom: 3rem;
+    mix-blend-mode: color-dodge;
+}
+
+#Inicio .inicio-button {
+    margin-left: 3vw;
+}
+
+#Inicio .inicio-button a:not(:first-child) {
+    margin-left: 1vw;
+}
+
+#Inicio .inicio-button a {
+    text-decoration: none;
+    background-color: #FBFAFE;
+    padding: 1.2rem;
+    font-size: 1.2rem;
+    border-radius: 2rem;
+    color: #131015;
+}
+
+#Inicio .inicio-button a:hover {
+    text-decoration: underline;
+    color: #210547;
+}
+
+main {
+    font-family: "Syne", sans-serif;
+}
+
+#Solucoes {
+    background-image: url("../imagens/fundo-teste.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 110vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#Solucoes h2 {
+    text-align: center;
+    font-size: 4.5rem;
+    margin-top: 3rem;
+    color: #FBFAFE;
+    margin-bottom: 2rem;
+}
+
+#Solucoes .solucoes-text {
+    color: #FBFAFE;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+#Solucoes a {
+    text-align: center;
+    text-decoration: none;
+    background-color: #FBFAFE;
+    width: fit-content;
+    align-self: center;
+    padding: 1.5rem;
+    font-size: 1.5rem;
+    color: #131015;
+    border-radius: 2rem;
+    margin-bottom: 4rem;
+}
+
+#Solucoes a:hover {
+    text-decoration: underline;
+}
+
+#Solucoes .solucoes-cards {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.card {
+   text-align: center;
+   background-color: white;
+   width: 50%;
+   margin-left: 8.8vw;
+   padding: 1rem
+}
+
+.card h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.card img {
+    height: 3cm;
+    margin-bottom: 1rem;
+}
+
+.card hr {
+    margin-bottom: 1rem;
+}
+
+.card p {
+    font-size: 1.3rem;
+}
+
+#Formacao {
+    background-image: url("../imagens/fundo2.jpg");
+    background-size:  cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#Formacao h2 {
+    font-size: 4.5rem;
+    color: #FBFAFE;
+    margin-top: 4.5rem;
+    margin-left: 3vw;
+    margin-bottom: 3rem;
+}
+
+#Formacao p {
+    font-size: 2.5rem;
+    margin-left: 3vw;
+    margin-bottom: 6rem;
+    color: #FBFAFE;
+}
+
+#Formacao li {
+    margin-left: 3vw;
+    list-style: none;
+    background-color: rgb(189, 186, 186);
+    margin-bottom: 3rem;
+    width: 35%;
+    font-size: 2rem;
+    align-items: center;
+    padding: 1rem;
+    mix-blend-mode: color-dodge;
+}
+
+#Formacao img {
+    height: 1.5cm;
+    margin-right: 2rem;
+}
+
+#Projetos {
+    display: flex;
+    flex-direction: column;
+    background-image: url("../imagens/fundo-teste.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 110vh;
+    text-align: center;
+}
+
+#Projetos h2 {
+    font-size: 4.5rem;
+    margin-top: 4.5rem;
+    text-align: center;
+    margin-bottom: 3rem;
+    color: #FBFAFE;
+}
+
+#Projetos .projetos-texto {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 6rem;
+    color: #FBFAFE;
+}
+
+#Projetos .projetos-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-self: center;
+    gap: 5rem
+}
+
+.card1 img {
+    height: 6cm;
+    margin-bottom: 2rem;
+}
+
+.card1 {
+    background-color: #FBFAFE;;
+    padding: 1.5rem;
+    width: fit-content;
+}
+
+.card1 h3 {
+    font-size:2rem;
+    margin-bottom: 2rem;
+}
+
+.card1 p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.card1 a {
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: #131015;
+}
+
+.card1 a:hover {
+    text-decoration: underline;
+}
+
+#Sobre {
+    background-image: url(../imagens/fundo4.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#Sobre h2 {
+    text-align: center;
+    color: #FBFAFE;
+    margin-bottom: 6rem;
+    margin-top: 4.5rem;
+    font-size: 4.5rem;
+}
+
+#Sobre .sobre-conteudo {
+    display: flex;
+    justify-content: center;
+    gap: 8rem;
+}
+
+.sobre-imagem img {
+    height: 15cm;
+}
+
+.sobre-conteudo-estilizacao ul {
+    display: inline-flex;
+}
+
+.sobre-conteudo-estilizacao li {
+    list-style: none;
+}
+
+.sobre-conteudo-estilizacao ul li:not(:last-child) {
+    margin-right: 5rem;
+}
+
+.sobre-conteudo-estilizacao a {
+    text-decoration: none;
+    color: #131015;
+    background-color: #FBFAFE;
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 1.5rem;
+}
+
+.sobre-conteudo-estilizacao a:hover {
+    text-decoration: underline;
+}
+
+.sobre-conteudo-estilizacao p {
+    color: #FBFAFE;
+    font-size: 2rem;
+    margin-bottom: 4rem;
+}
+
